@@ -1,0 +1,4 @@
+# teste do servidor basico
+# teste do servidor com a porta padrão POST http://localhost:8080/ 
+
+POST http://127.0.0.1:5000
